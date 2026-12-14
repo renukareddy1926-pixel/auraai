@@ -1,0 +1,6 @@
+{
+  "name": "AURA AI",
+  "description": "Your Personal AI. Your Everyday Automation. Personal AI productivity platform with AURA assistant, persistent memory, tasks, reminders, calendar, notes, and workflow automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
